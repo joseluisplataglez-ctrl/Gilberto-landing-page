@@ -11,12 +11,12 @@ import { library } from '@fortawesome/fontawesome-svg-core';
 import { faHouse, faEnvelope, faUserPen, faUserAstronaut,
   faTooth, faBullseye,faEye, faTrophy,faHospital, faClock,
 faEarthAmericas, faPhoneVolume } from '@fortawesome/free-solid-svg-icons'; // Import specific solid icons
-import { faTwitter, faFacebook } from '@fortawesome/free-brands-svg-icons'; // Import specific brand icons
+import { faTwitter, faFacebook, faCloudversify } from '@fortawesome/free-brands-svg-icons'; // Import specific brand icons
 
 library.add(faEarthAmericas,faPhoneVolume,
   faHouse, faTrophy, faEnvelope,faUserPen,
   faClock, faHospital, faTooth, faTwitter, 
-  faUserAstronaut, faBullseye, faEye, faFacebook); // Add icons to the library
+  faUserAstronaut, faBullseye, faEye, faFacebook, faCloudversify); // Add icons to the library
 
 function App() {
   const [count, setCount] = useState(0);
@@ -57,12 +57,12 @@ function App() {
           </div>
 
           <div className="py-2 text-center text-sm font-semibold text-blue-900/90 bg-linear-to-r/srgb from-blue-700/50 to-yellow-300/80">
-            Dental Azteca | Servicios Profesionales de la Salud [2025] ©
+            Cloud Computing | Servicios Profesionales de TI [2026] ©
             <span className="block font-extralight italic md:inline">
               Todos los Derechos Reservados.
             </span>
             <div className="mt-1 text-sm font-white font-light">
-              Powered by JLPG Services Team | <a href="mailto:jlpg.lrm.lmpr@gmail.com" className="hover:underline">jlpg.lrm.lmpr@gmail.com</a>
+              Powered by JLPG Services Team | <a href="mailto:jose.luis.plata.glez@gmail.com" className="hover:underline">jose.luis.plata.glez@gmail.com</a>
             </div>
           </div>
         

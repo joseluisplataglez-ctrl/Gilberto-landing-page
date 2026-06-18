@@ -3,40 +3,43 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 const Aboutus = () =>{
 
-    const descripcion = `Lo que hace que la clínica comenzara a destacar no fue la infraestructura, 
-    sino el trato. Cada paciente es recibido con una sonrisa, escuchado con atención
-     y atendido con precisión. En Dental Azteca convive con colegas comprometidos, creando un equipo 
-     que transmite seguridad y respeto. Los pacientes quedan satisfachos, no solo por los resultados, 
-     sino por cómo se sienten tratados.`;
+    const descripcion = `Ingeniero con mas de 15 años de
+                        experiencia en Tecnologías de la
+                        Información.`;
 
 
-     const descripcion2 = ` Hoy, Dental Azteca es reconocida en su comunidad. Ha crecido en tamaño, tecnología y 
-     equipo humano, pero mantiene intacta su esencia: profesionalismo, empatía y vocación. 
-     Muchos pacientes afirman que decidieron atenderse allí por la confianza que les inspira el personal, 
-     y eso, para Dental Azteca, es el mayor logro.`;
+     const descripcion2 = `Proporcionar un entorno tecnológico estandarizado, escalable y seguro como un servicio bajo demanda.
+      Eliminando la necesidad de diseñar la infraestructura desde cero, entregando plantillas y arquitecturas de 
+      referencia preconfiguradas que se adaptan a las necesidades del negocio de forma inmediata.
+                                `;
 
-     const mision = `Brindar atención odontológica integral, ética y de excelencia, respaldada por más de 20 años de experiencia, compromiso y actualización constante. Nuestra misión es cuidar la salud bucal de nuestros pacientes con profesionalismo, calidez humana y tecnología de vanguardia, generando confianza y bienestar en cada sonrisa que atendemos.
-    Esta misión refleja la trayectoria, el aprendizaje acumulado y el compromiso continuo de la clínica con la calidad y la atención centrada en el paciente.
-    `;
+     const mision = `Integrarme y colaborar en el área de
+                tecnologías de una empresa la cual
+                pueda desarrollar mis competencias a
+                nivel profesional respondiendo
+                eficientemente a su crecimiento en los
+                aspectos donde pueda apoyar y/o
+                mejorar.
+                    `;
 
-     const vision = `Convertirnos en un referente de excelencia odontológica, reconocido por brindar
-      atención integral, humana y profesional, respaldada por años de experiencia, actualización constante
-       y un compromiso genuino con la salud y bienestar de nuestros pacientes. Aspiramos a transformar
-        cada visita en una experiencia positiva, donde la confianza, la ética y la innovación se unan para
-         crear sonrisas saludables y duraderas..`;
+     const vision = `Convertirme en el habilitador tecnológico definitivo de la organización, transformando la infraestructura de TI
+      de un centro de costo complejo en un ecosistema de servicios automatizado, invisible y bajo demanda. Visualizamos un futuro
+       donde cualquier equipo de desarrollo pueda desplegar soluciones globales, seguras y altamente escalables en cuestión de minutos
+       , eliminando por completo la fricción operativa y garantizando la máxima eficiencia financiera y el cumplimiento normativo
+        de forma nativa`;
 
     return(
         <>
            <div className="">
-                <Hero title={"Quiénes somos"} image={""} className=""/>                
+                <Hero title={"About Us"} image={""} className=""/>                
             </div> 
 
             <div className=" ssm:px-10 ssm:pt-10 md:pt-10 md:pb-10 md:px-10 md:pr-10">
                 <div class=" bg-neutral-primary-soft p-6 border border-default
                   md:rounded-base shadow-xs  ">
-                    <img class="object-cover rounded-lg md:w-120 md:translate-x-40 ssm:w-100" src="assets/procon.jpg" alt=""/>
-                    <div class=" md:p-4 ssm:w-60 md:w-200 my-4 text-justify ">
-                        <h5 class="mb-2 text-2xl pt-5 font-bold tracking-tight text-heading">El inicio de un plan de vida.</h5>
+                    <img class="object-cover rounded-lg md:w-120 md:translate-x-100 ssm:w-100" src="src/assets/CloudServices.jpg" alt=""/>
+                    <div class=" md:p-4 ssm:w-60 md:w-full my-4 text-justify ">
+                        <h5 class="mb-2 text-2xl pt-5 font-bold tracking-tight text-heading">La nube es el trampoling al éxito!</h5>
                         <p class=" ssm:text-md">{descripcion}</p>
                         <p class="ssm:text-md text-justify">{descripcion2}</p>
                     </div>
@@ -50,7 +53,7 @@ const Aboutus = () =>{
                             <figcaption class="flex items-center justify-center">
                             <FontAwesomeIcon icon="fa-solid fa-bullseye" className='text-6xl text-cyan-800/60 font-extrabold'/>
                         </figcaption>  
-                            <h3 class="text-lg font-semibold text-heading pt-10">MISION</h3>
+                            <h3 class="text-lg font-semibold text-heading pt-10">MISSION</h3>
                             <p class="my-4 text-justify">{mision}</p>
                         </blockquote>                          
                     </figure>

@@ -5,18 +5,16 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 export default function Hero({ title, image, className = "" }) {
   return (
     <div
-      className="bg-cover bg-center bg-yellow-500/30  lg:h-50"
+      className="bg-cover bg-center bg-white  lg:h-50"
     >
-      <div className=" container max-w-7xl mx-auto flex relative md:justify-start ssm:justify-start ssm:items-center ssm:w-96 h-full">
-        <Title
-          isH1={true}
-          className="text-[40px] font-black text-blue-800/70 uppercase md:text-[60px] py-18 md:p-18 md:pl-0 z-10 overflow-hidden"
-        >
-          {title}
-        </Title>
-       <FontAwesomeIcon icon="fa-solid fa-tooth"
-        className='md:text-6xl ssm:text-4xl text-amber-700/50 
-        shadow-amber-800'/> 
+      <div className=" container max-w-4xl mx-auto flex relative space-x-60 md:justify-center ssm:justify-center ssm:items-center ssm:w-96 h-full">
+        {[...Array(3)].map((_, index) => (
+        <FontAwesomeIcon 
+          key={index}
+          icon="fa-brands fa-cloudversify" 
+          className="md:text-6xl ssm:text-2xl text-blue-500 shadow-blue-800" 
+        />
+      ))}
       </div>
     </div>
   );

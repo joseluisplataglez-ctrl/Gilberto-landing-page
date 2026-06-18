@@ -6,9 +6,9 @@ const Navbar = () => {
     return(
         <nav class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b shadow-blue-100 shadow-2xl border-default">
             <div class="max-w-7xl flex flex-wrap items-center md:justify-between ssm:justify-start ssm:px-5 mx-auto p-4">
-                <a href="https://www.unam.mx/" class="flex items-center space-x-3 rtl:space-x-reverse">
-                    <img src="assets/unam.png" class="h-11" alt="Unam Logo" />
-                    <span class="self-center text-xl text-brand font-extrabold  whitespace-nowrap">Dental Azteca</span>
+                <a class="flex items-center space-x-3 rtl:space-x-reverse">
+                    <span class="self-center text-xl text-blue-500 font-extrabold  whitespace-nowrap">PERFIL</span>
+                    <span class="self-center text-xl text-orange-600 font-extrabold  whitespace-nowrap"> GILBERTO</span>
                 </a>
                 <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center 
                 p-2 w-10 h-10 justify-center text-sm text-body rounded-base ssm:hiden md:hidden
@@ -20,16 +20,22 @@ const Navbar = () => {
                 <div class="hidden w-full ssm:bloc  md:block md:w-auto" id="navbar-default">
                 <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
                     <li>
-                    <AnchorLink href="#home" class="block py-2 px-3 text-white bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Inicio</AnchorLink>
+                    <AnchorLink href="#home" class="block py-2 px-3 text-white bg-brand rounded md:bg-transparent md:text-orange-600 md:p-0" aria-current="page">Home</AnchorLink>
                     </li>
                     <li>
-                    <AnchorLink href="#about" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Acerca de Nosotros</AnchorLink>
+                    <AnchorLink href="#about" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-orange-600 md:p-0 md:dark:hover:bg-transparent">About Us</AnchorLink>
                     </li>
                     <li>
-                    <AnchorLink href="#services" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Servicios</AnchorLink>
+                    <AnchorLink href="#services" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-orange-600 md:p-0 md:dark:hover:bg-transparent">Services</AnchorLink>
                     </li>
                     <li>
-                    <AnchorLink href="#location" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contacto</AnchorLink>
+                    <AnchorLink href="#services" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-orange-600 md:p-0 md:dark:hover:bg-transparent">Experience</AnchorLink>
+                    </li>
+                    <li>
+                    <AnchorLink href="#services" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-orange-600 md:p-0 md:dark:hover:bg-transparent">Courses and Certifications</AnchorLink>
+                    </li>
+                    <li>
+                    <AnchorLink href="#location" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-orange-600 md:p-0 md:dark:hover:bg-transparent">Contact</AnchorLink>
                     </li>
                 </ul>
                 </div>
